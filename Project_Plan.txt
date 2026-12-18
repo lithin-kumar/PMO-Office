@@ -1,0 +1,19 @@
+PMO OFFICE - PROJECT PLAN
+
+Project Name: Infrastructure Asset Management
+Project Owner: PMO Team
+
+Project Objectives:
+1. Maintain centralized inventory records.
+2. Track infrastructure assets.
+3. Monitor project progress.
+4. Ensure collaboration across distributed teams.
+
+Project Phases:
+Phase 1: Requirement Gathering
+Phase 2: Planning
+Phase 3: Implementation
+Phase 4: Testing
+Phase 5: Project Closure
+
+Project Status: In Progress
